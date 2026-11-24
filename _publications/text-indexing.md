@@ -6,7 +6,7 @@ date: 2026-7-1
 link: https://arxiv.org/abs/2607.24043
 
 citation: >
-  tba
+  Ben Bals, Panagiotis Charalampopoulos, Oded Lachish, Solon P. Pissis and Hilde Verbeek. Text Indexing: From Reporting to Counting. In *European Symposium on Algorithms (ESA)*, 2026.
 ---
 
 We prove an elementary yet powerful combinatorial lemma: in any rooted tree with $L$ leaves, the number of nodes whose depth is smaller than the number of their leaf descendants is at most $L$.

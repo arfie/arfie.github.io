@@ -2,11 +2,11 @@
 title: 'When is String Reconstruction using de Bruijn Graphs Hard?'
 authors: [ben, sebastiaan, solon, leen, hilde]
 link: https://dl.acm.org/doi/abs/10.1145/3841640
-conf: Transactions on Algorithms, 2026
+conf: Transactions on Algorithms, vol. 22, no. 4, 2026
 date: 2026-08-13
 
 citation: >
-  Ben Bals, Sebastiaan van Krieken, Solon Pissis, Leen Stougie, and Hilde Verbeek. 2025. When is String Reconstruction using de Bruijn Graphs Hard? In *European Symposium on Algorithms (ESA)*, 2025.
+  Ben Bals, Sebastiaan van Krieken, Solon P. Pissis, Leen Stougie, and Hilde Verbeek. When is String Reconstruction using de Bruijn Graphs Hard? In *ACM Transactions on Algorithms (TALG)*, vol. 22, no. 4, 2026.
 ---
 
 The reduction of the fragment assembly problem to (variations of) the classical Eulerian trail problem [Pevzner et al., PNAS 2001] has led to remarkable progress in genome assembly. This reduction employs the notion of *de Bruijn graph* $G=(V,E)$ of order $k$ over an alphabet $\Sigma$. A single Eulerian trail in $G$ represents a *candidate* genome reconstruction. Bernardini et al. have also introduced the complementary idea in data privacy [ALENEX 2020] based on $z$-anonymity. Let $S$ be a private string that we would like to release, preventing, however, its full reconstruction. For a privacy threshold $z>0$, we compute the largest $k$ for which there exist at least $z$ Eulerian trails in the order-$k$ de Bruijn graph of $S$, and release a string $S'$ obtained via a random Eulerian trail.

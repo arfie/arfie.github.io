@@ -6,7 +6,7 @@ conf: arXiv pre-print
 date: 2026-4-15
 
 citation: >
-  Alan Frieze, Ross Kang, Aditya Raut, Michelle Sweering and Hilde Verbeek. Coloring Powers of Random Graphs. arXiv pre-print. 2604.14006, 2026. https://arxiv.org/abs/2604.14006
+  Alan Frieze, Ross Kang, Aditya Raut, Michelle Sweering and Hilde Verbeek. Coloring Powers of Random Graphs. *arXiv pre-print* 2604.14006, 2026.
 ---
 
 Given a graph $G$ and an integer $r\ge 1$, the $r$th power $G^r$ of $G$ is the graph obtained from $G$ by adding edges for all pairs of distinct vertices at distance at most $r$ from each other. We focus on two basic structural properties of the $r$th power of the binomial random graph $G_{n,p}$, namely, the maximum degree $\Delta(G_{n,p}^r)$ and the chromatic number $\chi(G_{n,p}^r)$, and give with high probability (w.h.p.) bounds.

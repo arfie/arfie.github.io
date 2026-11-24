@@ -11,7 +11,7 @@ links:
       type: pdf
 
 citation: >
-  Hilde Verbeek, Lorraine A.K. Ayad, Grigorios Loukides, and Solon P. Pissis. Minimizing the minimizers via alphabet reordering. Theoretical Computer Science, Volume 1076, 2026, 115932, https://doi.org/10.1016/j.tcs.2026.115932.
+  Hilde Verbeek, Lorraine A.K. Ayad, Grigorios Loukides, and Solon P. Pissis. Minimizing the Minimizers via Alphabet Reordering. In *Theoretical Computer Science (TCS)*, vol. 1076, no. 115932, 2026.
 
 ---
 

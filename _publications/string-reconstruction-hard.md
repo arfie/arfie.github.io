@@ -1,6 +1,6 @@
 ---
 title: 'When is String Reconstruction using de Bruijn Graphs Hard?'
-authors: [ben, sebastiaan, solon, leen, hilde]
+authors: [ben, bberendsohn, sebastiaan, solon, leen, hilde]
 link: https://dl.acm.org/doi/abs/10.1145/3841640
 conf: Transactions on Algorithms, vol. 22, no. 4, 2026
 date: 2026-08-13
